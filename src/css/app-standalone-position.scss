@@ -1,0 +1,11 @@
+.app-standalone-position {
+    background-color: #f00;
+
+    .rmnd-widget .rmnd-footer button.float {
+        @media screen and (max-width: 480px) {
+            right: 15px;
+            bottom: 70px;
+        }
+    }
+}
+

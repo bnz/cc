@@ -1,0 +1,1012 @@
+@import '../../../../common/variables.scss';
+
+.trccPluginSidenav {
+    width: 48px;
+    z-index: 1039;
+    top: 0;
+    right: 0;
+    position: absolute;
+    background-color: #6c6c6c;
+    overflow-x: hidden;
+    padding-top: 5px;
+    height: 100dvh;
+    @supports not (height: 100dvh) {
+        height: calc(var(--vh, 1vh) * 100);
+    };
+
+    // -webkit-box-shadow: 0px 0px 10px 7px $sideBarBoxShadow;
+    // box-shadow: 0px 0px 10px 7px $sideBarBoxShadow;
+    .object-relation-div {
+        margin: -10px 0px 10px 0px;
+        display: none;
+
+        span {
+            font-size: 10px;
+            color: $readColor;
+            font-weight: 600;
+            padding: 2px 5px;
+        }
+    }
+
+    span {
+        font-size: 14px;
+        padding: 6px 8px 6px 8px;
+        text-decoration: none;
+        color: $rightPanelColor;
+        display: block;
+        text-align: center;
+        word-break: break-all;
+    }
+
+    p {
+        // padding: 6px 8px 6px 8px;
+        text-decoration: none;
+        font-size: 22px;
+        color: $rightPanelColor;
+        display: block;
+        cursor: pointer;
+        text-align: center;
+
+        i {
+            color: $iconActiveColor;
+            font-size: 0.8em;
+        }
+
+        //theme
+        // i:hover {
+        //   color: $iconHoverColor;
+        //   font-size: 0.8em;
+        // }
+        // .active {
+        //   color: $iconActiveColor;
+        // }
+        .highlight {
+            color: $highlightColor;
+            animation: pulse 3s infinite linear;
+        }
+
+        @keyframes pulse {
+            0% {
+                opacity: 1;
+                color: white;
+            }
+
+            50% {
+                opacity: 1;
+                filter: drop-shadow(0px 0px 8px white);
+                color: #9cff99;
+            }
+
+            100% {
+                opacity: 1;
+                color: white;
+            }
+        }
+
+        @keyframes pulse {
+            0% {
+                opacity: 1;
+                color: white;
+            }
+
+            50% {
+                opacity: 1;
+                filter: drop-shadow(0px 0px 8px white);
+                color: #9cff99;
+            }
+
+            100% {
+                opacity: 1;
+                color: white;
+            }
+        }
+
+        @keyframes filter-animation {
+            0% {
+                -webkit-filter: drop-shadow(0px 1px 6px $highlightKeyFrameLight);
+                -ms-filter: drop-shadow(0px 1px 6px $highlightKeyFrameLight);
+                -o-filter: drop-shadow(0px 1px 6px $highlightKeyFrameLight);
+                -mos-filter: drop-shadow(0px 1px 6px $highlightKeyFrameLight);
+                filter: drop-shadow(0px 1px 6px $highlightKeyFrameLight);
+            }
+
+            25% {
+                -webkit-filter: drop-shadow(0px 1px 6px $highlightKeyFrameDark);
+                -ms-filter: drop-shadow(0px 1px 6px $highlightKeyFrameDark);
+                -o-filter: drop-shadow(0px 1px 6px $highlightKeyFrameDark);
+                -mos-filter: drop-shadow(0px 1px 6px $highlightKeyFrameDark);
+                filter: drop-shadow(0px 1px 6px $highlightKeyFrameDark);
+            }
+
+            50% {
+                -webkit-filter: drop-shadow(0px 1px 6px $highlightKeyFrameLight);
+                -ms-filter: drop-shadow(0px 1px 6px $highlightKeyFrameLight);
+                -o-filter: drop-shadow(0px 1px 6px $highlightKeyFrameLight);
+                -mos-filter: drop-shadow(0px 1px 6px $highlightKeyFrameLight);
+                filter: drop-shadow(0px 1px 6px $highlightKeyFrameLight);
+            }
+
+            75% {
+                -webkit-filter: drop-shadow(0px 1px 6px);
+                -ms-filter: drop-shadow(0px 1px 6px $highlightKeyFrameDark);
+                -o-filter: drop-shadow(0px 1px 6px $highlightKeyFrameDark);
+                -mos-filter: drop-shadow(0px 1px 6px $highlightKeyFrameDark);
+                filter: drop-shadow(0px 1px 6px $highlightKeyFrameDark);
+            }
+
+            100% {
+                -webkit-filter: drop-shadow(0px 1px 6px $highlightKeyFrameLight);
+                -ms-filter: drop-shadow(0px 1px 6px $highlightKeyFrameLight);
+                -o-filter: drop-shadow(0px 1px 6px $highlightKeyFrameLight);
+                -mos-filter: drop-shadow(0px 1px 6px $highlightKeyFrameLight);
+                filter: drop-shadow(0px 1px 6px $highlightKeyFrameLight);
+            }
+        }
+
+        .highlight:hover {
+            color: $highlightHoverColor;
+        }
+    }
+
+    //theme
+    // p i:hover {
+    //   filter: drop-shadow(0px 0px 8px white);
+    // }
+    .trccMenuItem {
+        position: relative;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin: 0;
+        border-radius: 4px;
+    }
+
+    .trccMenuItem .badge {
+        position: absolute;
+        right: 2px;
+        top: 2px;
+        border-radius: 50%;
+        background: $notificationColor;
+        color: white;
+        font-size: 10px;
+    }
+
+    .trccMenuItem .notesIcon {
+        background: transparent;
+        right: -1px;
+        margin-bottom: 2px;
+        top: auto;
+        bottom: 0;
+    }
+
+    .msnt-custom-history-toggle {
+        background: none;
+        border: none;
+        color: #f8f9fa;
+        font-size: 0.8em;
+        padding: 4px 0px 0px 0px !important;
+        width: 100%;
+        height: 100%;
+        cursor: pointer;
+    }
+
+    // .msnt-custom-history-toggle:hover {
+    //   filter: drop-shadow(0px 0px 8px white);
+    // }
+    .msnt-custom-history-toggle * {
+        pointer-events: none;
+    }
+
+    //Fixed for multiple cases, will optimize below code after finalizing
+    .dynamic-badge {
+        position: absolute;
+        background: #d55933;
+        color: white;
+        font-size: 10px;
+        padding: 0;
+        font-weight: 700;
+        text-align: center;
+        display: flex;
+        justify-content: center;
+        align-items: flex-end;
+        width: auto;
+        height: 17px;
+        padding: 0px 4px;
+        top: -3px;
+        border-radius: 20px;
+        min-width: 16px;
+        box-sizing: border-box;
+
+        @media screen and (max-width: 480px) {
+            top: -3px;
+        }
+    }
+
+    .trccMenuItem .unread-badge {
+        background: $unReadColor;
+        left: 0px;
+    }
+
+    .trccMenuItem .read-badge {
+        background: $notificationColor;
+        right: 1px;
+
+        @media screen and (max-width: 480px) {
+            right: -1px;
+        }
+    }
+
+    .read-badge.length-3,
+    .read-badge.length-4,
+    .read-badge.length-5 {
+        right: -4px !important;
+    }
+
+    .read-badge.mail {
+        right: -2px;
+    }
+
+    .unread-badge.length-3,
+    .unread-badge.length-4,
+    .unread-badge.length-5 {
+        left: -4px !important;
+    }
+
+    .dynamic-badge.length-3,
+    .dynamic-badge.length-4,
+    .dynamic-badge.length-5 {
+        top: -6px !important;
+
+        @media screen and (max-width: 480px) {
+            top: -8px !important;
+        }
+    }
+
+    .dynamic-badge.length-2 {
+        top: -6px !important;
+    }
+
+    .dynamic-badge.facebook.length-3,
+    .dynamic-badge.facebook.length-4,
+    .dynamic-badge.facebook.length-5 {
+        top: -7px !important;
+
+        @media screen and (max-width: 480px) {
+            top: -9px !important;
+        }
+    }
+
+    .dynamic-badge.notification {
+        top: 0px;
+    }
+
+    .dynamic-badge.notification.length-2 {
+        top: -4px;
+
+        @media screen and (max-width: 480px) {
+            top: -6px;
+        }
+    }
+}
+
+/* On smaller screens, where height is less than 450px, change the style of the sidebar (less padding and a smaller font size) */
+@media screen and (max-height: 450px) {
+    .trccPluginSidenav {
+        padding-top: 15px;
+    }
+
+    .trccPluginSidenav a {
+        font-size: 18px;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .trccPluginSidenav {
+        position: fixed;
+    }
+}
+
+.trcc-plugin-hide-class {
+    i {
+        display: none;
+    }
+}
+
+.trccPluginStandaloneApp {
+    .trccApplicationOuter {
+        z-index: 999;
+        display: none;
+        box-shadow: 0 0px 5px #0000004d;
+    }
+
+    .trccApplicationOuter.hide {
+        display: none !important;
+    }
+
+    .trccApplicationMain.hide {
+        display: none;
+    }
+
+    .trccPluginMenuIcon {
+        cursor: pointer;
+    }
+
+    .mainpageColor .trccMenuItem {
+        background: none !important;
+    }
+}
+
+@media screen and (max-width: 1130px) {
+    .trccPluginStandaloneApp {
+        .trccApplicationOuter.expand {
+            right: 162px !important;
+            transition: right 0.3s;
+        }
+    }
+}
+
+@media screen and (max-width: 600px) {
+    .trccPluginStandaloneApp {
+        .trccApplicationOuter.expand {
+            right: 49px !important;
+            transition: right 0.3s;
+        }
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .trccPluginStandaloneApp {
+        .trccApplicationOuter.expand {
+            right: 0 !important;
+            transition: right 0.3s;
+        }
+    }
+}
+
+@media screen and (min-width: 600px) {
+    .trccPluginStandaloneApp {
+        .trccApplicationOuter.expand {
+            right: 113px;
+            transition: right 0.3s;
+        }
+    }
+}
+
+@media screen and (min-width: 480px) {
+    .trccPluginSidenav .trccMenuItem {
+        margin-left: 7px;
+    }
+
+    .trccFirstMenu div,
+    .trccSecondMenuItems div {
+        display: block;
+    }
+
+    .trccPluginStandaloneApp {
+
+        .trccFirstMenu div,
+        .trccSecondMenuItems div {
+            display: flex;
+            flex-flow: row;
+            align-items: center;
+            justify-content: center;
+            margin-left: unset;
+        }
+
+        // .trccApplicationOuter.expand {
+        //   right: 158px;
+        //   transition: right 0.3s;
+        // }
+        .trccApplicationOuter {
+            display: flex;
+            flex-direction: column;
+            height: 100dvh;
+            @supports not (height: 100dvh) {
+                height: calc(var(--vh, 1vh) * 100);
+            };
+            width: calc(100% - 49px);
+            right: 0px;
+            position: relative;
+            top: 0;
+            transition: right 0.3s;
+            @media screen and (max-width: 1130px) {
+                position: fixed;
+                width: 390px;
+                right: 49px;
+            }
+
+            .trccApplicationMain {
+                flex: 1;
+                min-height: 0;
+                //border: 1px solid #000;
+                position: unset !important;
+                width: 100% !important;
+                box-shadow: none;
+            }
+
+            .reminder-modal-popup.rmnd-display-block {
+                position: relative !important;
+                top: unset !important;
+                left: unset !important;
+                right: unset !important;
+            }
+
+            .active-1 {
+                height: 100dvh !important;
+                @supports not (height: 100dvh) {
+                    height: calc(var(--vh, 1vh) * 100) !important;
+                };
+            }
+
+            .active-2 {
+                height: 50dvh !important;
+                @supports not (height: 50dvh) {
+                    height: calc(var(--vh, 1vh) * 50) !important;
+                };
+
+                .rmnd-main-container main.route-content.rmnd-route-content {
+                    height: calc(50dvh - 174px) !important;
+                    @supports not (height: 50dvh) {
+                        height: calc(var(--vh, 1vh) * 50 - 174px) !important;
+                    };
+                }
+
+                .rmnd-main-container main.route-content.rmnd-with-all-day {
+                    height: calc(50dvh - 204px) !important;
+                    @supports not (height: 50dvh) {
+                        height: calc(var(--vh, 1vh) * 50 - 204px) !important;
+                    };
+                }
+
+                .rmnd-main-container main.route-content.rmnd-route-content.rmnd-timeline-view {
+                    height: calc(50dvh - 154px) !important;
+                    @supports not (height: 50dvh) {
+                        height: calc(var(--vh, 1vh) * 50 - 154px) !important;
+                    };
+                }
+
+                .rmnd-main-container main.route-content.rmnd-with-all-day.rmnd-timeline-view {
+                    height: calc(50dvh - 184px) !important;
+                    @supports not (height: 50dvh) {
+                        height: calc(var(--vh, 1vh) * 50 - 184px) !important;
+                    };
+                }
+            }
+
+            .active-3 {
+                height: calc(100dvh / 3) !important;
+                @supports not (height: 100dvh) {
+                    height: calc((var(--vh, 1vh) * 100) / 3) !important;
+                };
+
+                .rmnd-main-container main.route-content.rmnd-route-content {
+                    height: calc(33dvh - 174px) !important;
+                    @supports not (height: 33dvh) {
+                        height: calc(var(--vh, 1vh) * 33 - 174px) !important;
+                    };
+                }
+
+                .rmnd-main-container main.route-content.rmnd-with-all-day {
+                    height: calc(33dvh - 204px) !important;
+                    @supports not (height: 33dvh) {
+                        height: calc(var(--vh, 1vh) * 33 - 204px) !important;
+                    };
+                }
+
+                .rmnd-main-container main.route-content.rmnd-route-content.rmnd-timeline-view {
+                    height: calc(33dvh - 154px) !important;
+                    @supports not (height: 33dvh) {
+                        height: calc(var(--vh, 1vh) * 33 - 154px) !important;
+                    };
+                }
+
+                .rmnd-main-container main.route-content.rmnd-with-all-day.rmnd-timeline-view {
+                    height: calc(33dvh - 184px) !important;
+                    @supports not (height: 33dvh) {
+                        height: calc(var(--vh, 1vh) * 33 - 184px) !important;
+                    };
+                }
+            }
+
+            .position-1 {
+                order: 1;
+            }
+
+            .position-2 {
+                order: 2;
+            }
+
+            .position-3 {
+                order: 3;
+            }
+
+            .position-4 {
+                order: 4;
+            }
+
+            .position-5 {
+                order: 5;
+            }
+
+            .position-6 {
+                order: 6;
+            }
+
+            .trccBorder {
+                border: 1px solid #e3e3e3;
+            }
+        }
+
+        .trccPluginSidenav.expand {
+            width: 160px;
+            transition: width 0.3s;
+
+            .trccCommTypeLabel {
+                display: flex !important;
+            }
+
+            .trccSecondMenu {
+                margin-top: 0px !important;
+            }
+        }
+
+        .trccPluginSidenav {
+            background: #ffffff !important;
+            //  width: 48px;
+            transition: width 0.3s;
+            border: 1px solid #e7e9eb;
+            padding-top: 0px;
+            height: calc(100vh - 2px);
+            height: calc(100dvh - 2px);
+            @supports not (height: 100dvh) {
+                height: calc(var(--vh, 1vh) * 100 - 2px);
+            };
+
+            .trccMenuOuter {
+                margin: 0px 5px;
+                padding-top: 5px;
+            }
+
+            .trccMenuItem {
+                margin: 0;
+                width: 34px;
+                height: 34px;
+            }
+
+            .trccFirstMenu,
+            .trccSecondMenuItems {
+                display: flex;
+                flex-flow: column;
+                gap: 8px;
+            }
+
+            .trccFirstMenu div,
+            .trccSecondMenuItems div {
+                margin: 0;
+                justify-content: revert;
+            }
+
+            // trccPluginSidenav >
+            .trccPluginLineSeperator {
+                width: 100% !important;
+                border-top: 1px solid #e7e9eb !important;
+            }
+
+            .trccCommTypeLabel {
+                font-size: 12px;
+                line-height: 18px;
+                font-weight: 400;
+                font-family: Roboto;
+                color: #434c5d;
+                text-transform: capitalize;
+                display: none;
+                white-space: nowrap;
+            }
+
+            .trccCommTypeLabel.trccMainPageLabel {
+                font-size: 18px;
+                font-weight: 700;
+                line-height: 36px;
+            }
+
+            .trccViewMoreSection.mobile {
+                display: none !important;
+            }
+
+            .trccViewMoreSection.desktop {
+                display: flex;
+                align-items: center;
+                position: absolute;
+                bottom: 12px;
+                margin: 0;
+                gap: 10px;
+            }
+
+            .trccMenuSection div,
+            .trccSecondMenuItems div {
+                gap: 10px;
+            }
+
+            .trccSecondMenu {
+                margin-top: 10px;
+            }
+        }
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .trccPluginStandaloneApp.fullView {
+        // .is-opened app-topics .action-default {
+        //   margin-bottom: 34dvh;
+        //   height: 70px;
+        // }
+        // .app-standalone-position:has(.is-opened .history-model.chat){
+        //   margin: 34dvh 0;
+        // }
+        .trccPluginSidenav {
+            display: none;
+        }
+
+        .trccApplicationOuter {
+            z-index: 1601 !important;
+        }
+
+        .app-standalone-position {
+            height: 100dvh !important;
+            @supports not (height: 100dvh) {
+                height: calc(var(--vh, 1vh) * 100) !important;
+            };
+        }
+
+        .rmnd-internal-container {
+            height: 100vh !important;
+            @supports not (height: 100dvh) {
+                height: calc(var(--vh, 1vh) * 100) !important;
+            };
+        }
+    }
+    .trccPluginStandaloneApp:not(.hidden) {
+        .trccApplicationOuter.expand {
+            .rmnd-main-container main.route-content.rmnd-route-content {
+                height: calc(100dvh - 301px) !important;
+                @supports not (height: 100dvh) {
+                    height: calc(var(--vh, 1vh) * 100 - 301px) !important;
+                };
+            }
+
+            .rmnd-main-container main.route-content.rmnd-with-all-day {
+                height: calc(100dvh - 331px) !important;
+                @supports not (height: 100dvh) {
+                    height: calc(var(--vh, 1vh) * 100 - 331px) !important;
+                };
+            }
+
+            .rmnd-main-container main.route-content.rmnd-route-content.rmnd-timeline-view {
+                height: calc(100dvh - 281px) !important;
+                @supports not (height: 100dvh) {
+                    height: calc(var(--vh, 1vh) * 100 - 281px) !important;
+                };
+            }
+
+            .rmnd-main-container main.route-content.rmnd-with-all-day.rmnd-timeline-view {
+                height: calc(100dvh - 311px) !important;
+                @supports not (height: 100dvh) {
+                    height: calc(var(--vh, 1vh) * 100 - 311px) !important;
+                };
+            }
+
+            .rmnd-internal-container {
+                height: calc(100dvh - 72px);
+                @supports not (height: 100dvh) {
+                    height: calc(var(--vh, 1vh) * 100 - 72px);
+                };
+            }
+        }
+
+        .trccApplicationOuter.minimize {
+            .rmnd-main-container main.route-content.rmnd-route-content {
+                height: calc(100dvh - 195px) !important;
+                @supports not (height: 100dvh) {
+                    height: calc(var(--vh, 1vh) * 100 - 195px) !important;
+                };
+            }
+
+            .rmnd-main-container main.route-content.rmnd-with-all-day {
+                height: calc(100dvh - 226px) !important;
+                @supports not (height: 100dvh) {
+                    height: calc(var(--vh, 1vh) * 100 - 226px) !important;
+                };
+            }
+
+            .rmnd-main-container main.route-content.rmnd-route-content.rmnd-timeline-view {
+                height: calc(100dvh - 175px) !important;
+                @supports not (height: 100dvh) {
+                    height: calc(var(--vh, 1vh) * 100 - 175px) !important;
+                };
+            }
+
+            .rmnd-main-container main.route-content.rmnd-with-all-day.rmnd-timeline-view {
+                height: calc(100dvh - 206px) !important;
+                @supports not (height: 100dvh) {
+                    height: calc(var(--vh, 1vh) * 100 - 206px) !important;
+                };
+            }
+
+            .rmnd-internal-container {
+                height: 100dvh;
+                @supports not (height: 100dvh) {
+                    height: calc(var(--vh, 1vh) * 100);
+                };
+            }
+        }
+    }
+
+    .trccPluginStandaloneApp {
+        .trccPluginSidenav.minimize {
+            .dynamic-badge {
+                display: none;
+            }
+        }
+
+        .trccApplicationOuter {
+            display: flex;
+            flex-direction: column;
+            position: fixed;
+            width: 100%;
+            right: 0px;
+            top: 0;
+
+            .rmnd-main-container main.route-content.rmnd-route-content {
+                height: calc(100dvh - 234px) !important;
+                @supports not (height: 100dvh) {
+                    height: calc(var(--vh, 1vh) * 100 - 234px) !important;
+                };
+            }
+
+            .rmnd-main-container main.route-content.rmnd-route-content.rmnd-with-all-day {
+                height: calc(100dvh - 265px) !important;
+                @supports not (height: 100dvh) {
+                    height: calc(var(--vh, 1vh) * 100 - 265px) !important;
+                };
+            }
+
+            .rmnd-main-container main.route-content.rmnd-route-content.rmnd-timeline-view {
+                height: calc(100dvh - 214px) !important;
+                @supports not (height: 100dvh) {
+                    height: calc(var(--vh, 1vh) * 100 - 214px) !important;
+                };
+            }
+
+            .rmnd-main-container main.route-content.rmnd-route-content.rmnd-with-all-day.rmnd-timeline-view {
+                height: calc(100dvh - 245px) !important;
+                @supports not (height: 100dvh) {
+                    height: calc(var(--vh, 1vh) * 100 - 245px) !important;
+                };
+            }
+        }
+
+        .trccPluginSidenav {
+            z-index: 1050;
+            width: 100% !important;
+            padding: 0 !important;
+            height: auto !important;
+
+            .trccMenuItem {
+                display: block;
+                margin: auto;
+            }
+
+            .trccPluginLineSeperator {
+                display: none;
+            }
+
+            .trccCommTypeLabel {
+                display: block !important;
+                text-align: center;
+                font-size: 10px;
+                font-family: Roboto;
+                line-height: 12px;
+                color: #3d4555;
+                padding-top: 3px;
+                font-weight: 400;
+            }
+
+            .trccMenuOuter {
+                position: relative;
+                position: fixed;
+                width: 100%;
+                bottom: 0;
+                transition: bottom 0.3s;
+            }
+
+            .trccMenuSection {
+                display: flex;
+                align-items: center;
+                position: absolute;
+                width: calc(100% - 10px);
+                bottom: 0px;
+                z-index: 99;
+                background: #fff;
+                padding: 5px;
+                // height: 84px;
+                box-sizing: unset !important;
+                overflow: hidden;
+                transition: bottom 0.3s;
+            }
+
+            .trccFirstMenu {
+                padding-top: 6px;
+                padding-bottom: calc(5px + env(safe-area-inset-bottom, 0px));
+            }
+
+            .trccMenuSection div {
+                margin: 0;
+                flex: 20% 0 0;
+                text-transform: capitalize;
+            }
+
+            .trccSecondMenu {
+                z-index: 9;
+                transition: bottom 0.3s;
+                box-shadow: 0px -4px 16px 0px #0000000f;
+                flex-flow: column;
+                bottom: -9px;
+                padding-bottom: 0px;
+            }
+
+            .trccSecondMenu.expand {
+                bottom: 60px;
+                transition: bottom 0.3s;
+                border-radius: 8px 8px 0px 0px;
+                padding-bottom: calc(5px + env(safe-area-inset-bottom, 0px));
+            }
+
+            .trccSecondMenuItems {
+                display: flex;
+                width: 100%;
+                justify-content: center;
+            }
+
+            .trccSecondMenuBar span {
+                display: block;
+                width: 64px;
+                height: 4px;
+                background: #e7e9eb;
+                border-radius: 90px;
+                padding: 0px;
+            }
+
+            .trccViewMoreSection.mobile {
+                display: block !important;
+            }
+
+            .trccViewMoreSection.desktop {
+                display: none !important;
+            }
+
+            .viewMoreColor:hover {
+                background: none !important;
+            }
+
+            .viewMoreColor.expand {
+                background: #f5f6f7 !important;
+            }
+
+            // .trccMenuOuter.expand .trccMenuOuterBackground {
+            //   position: fixed;
+            //   height: 100%;
+            //   width: 100%;
+            //   top: 0;
+            //   left: 0;
+            //   background: #0000004d;
+            // }
+        }
+    }
+
+    .trccPluginStandaloneApp.hidden {
+        .rmnd-main-container main.route-content.rmnd-route-content {
+            height: calc(100dvh - 172px) !important;
+            @supports not (height: 100dvh) {
+                height: calc(var(--vh, 1vh) * 100 - 172px) !important;
+            };
+        }
+
+        .rmnd-main-container main.route-content.rmnd-with-all-day {
+            height: calc(100dvh - 202px) !important;
+            @supports not (height: 100dvh) {
+                height: calc(var(--vh, 1vh) * 100 - 202px) !important;
+            };
+        }
+
+        .rmnd-main-container main.route-content.rmnd-route-content.rmnd-timeline-view {
+            height: calc(100dvh - 152px) !important;
+            @supports not (height: 100dvh) {
+                height: calc(var(--vh, 1vh) * 100 - 152px) !important;
+            };
+        }
+
+        .rmnd-main-container main.route-content.rmnd-with-all-day.rmnd-timeline-view {
+            height: calc(100dvh - 182px) !important;
+            @supports not (height: 100dvh) {
+                height: calc(var(--vh, 1vh) * 100 - 182px) !important;
+            };
+        }
+
+        .rmnd-internal-container {
+            height: 100dvh !important;
+            @supports not (height: 100dvh) {
+                height: calc(var(--vh, 1vh) * 100) !important;
+            };
+        }
+    }
+}
+
+.trccCommTypeLabel,
+.trccSecondMenuBar {
+    display: none !important;
+    transition: display 1s;
+}
+
+.trccSecondMenuBarShow {
+    display: flex !important;
+    cursor: pointer;
+    justify-content: center;
+    width: 100%;
+    margin-top: -6px !important;
+    padding-top: 8px;
+    padding-bottom: 8px;
+}
+
+.trccMenuMinimize {
+    bottom: -108px !important;
+    //transition: margin-bottom 0.5s;
+}
+
+.trccSecondMenuItems .trccHideComponent#new_maildisabled {
+    display: none !important;
+}
+
+.mail-app-section #mail-app {
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+}
+
+@media screen and (width: 480px) {
+    .trccPluginStandaloneApp .trccPluginSidenav .trccFirstMenu {
+        flex-direction: row;
+        gap: 0;
+    }
+    .trccPluginStandaloneApp .trccPluginSidenav .trccMenuSection div {
+        flex-direction: row;
+        align-items: center;
+    }
+    .trccPluginStandaloneApp .trccPluginSidenav .trccCommTypeLabel.trccMainPageLabel {
+        display: block !important;
+        text-align: center;
+        font-size: 10px;
+        font-family: Roboto;
+        line-height: 12px;
+        color: #3d4555;
+        padding-top: 3px;
+        font-weight: 400;
+    }
+    .trccMainPage197 {
+        padding: 0 !important;
+    }
+    .trccPluginStandaloneApp .trccPluginSidenav .trccMenuSection div, .trccPluginStandaloneApp .trccPluginSidenav .trccSecondMenuItems div {
+        gap: 0;
+        flex-direction: column;
+    }
+    .trccPluginStandaloneApp .trccPluginSidenav .trccSecondMenu .trccSecondMenuItems {
+        flex-direction: row;
+    }
+    .trccMainPage100 {
+        width: 100% !important;
+        left: 0;
+    }
+    .trccPluginStandaloneApp .trccPluginSidenav .trccMenuOuter {
+        margin: 0;
+    }
+}

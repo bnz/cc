@@ -1,0 +1,113 @@
+@import '../../common/variables.scss';
+
+// [class*="col-sm"],
+// [class*="col"] {
+//   padding: 0px !important;
+// }
+.mail-app-section > div:only-child {
+    margin: 20px 0px 30px 94px;
+    position: absolute !important;
+    width: 90%;
+    height: 88% !important;
+    z-index: 1060;
+}
+
+.reminder-modal {
+    margin: 20px 0px 30px 94px;
+    position: absolute !important;
+    width: 90%;
+    height: 88% !important;
+    z-index: 1060;
+}
+
+.chat-modal {
+    padding: 20px;
+    position: fixed;
+    left: 4%;
+    top: 4%;
+    width: 90%;
+    height: 90%;
+    overflow: auto;
+    background: #fff;
+}
+
+.communication-center .modal-backdrop {
+    background-color: #31363f;
+    bottom: 0;
+    left: 0;
+    position: fixed;
+    right: 0;
+    top: 0;
+    z-index: 1040;
+}
+
+.communication-center .modal-backdrop.fade.in {
+    opacity: 0.8;
+    display: block;
+}
+
+.communication-center .modal-backdrop.fade {
+    display: none;
+    opacity: 0;
+}
+
+.entry-point-background-color {
+    background: $backgroundColor;
+}
+
+.reminder-modal.hidden {
+    display: none;
+}
+
+.compose-mail-section.expand > div:only-child {
+    right: 480px !important;
+}
+
+.compose-mail-section > div:only-child {
+    box-shadow: 0 2px 5px #0000004d;
+    right: 62px;
+    align-items: end;
+    justify-content: right;
+    top: auto;
+    bottom: 5px;
+    position: fixed !important;
+    width: 600px;
+    height: 600px !important;
+    z-index: 1001;
+
+    @media screen and (max-width: 900px) {
+        width: 500px;
+        height: 500px !important;
+    }
+
+    @media screen and (max-width: 600px) {
+        width: 400px;
+        height: 400px !important;
+    }
+
+    @media screen and (max-width: 480px) {
+        width: 96%;
+        right: 10px !important;
+        height: 60dvh !important;
+        @supports not (height: 60dvh) {
+            height: calc(var(--vh, 1vh) * 60) !important;
+        };
+        bottom: 50px;
+        top: auto;
+    }
+}
+
+.compose-mail-section .container-compose {
+    width: auto !important;
+}
+
+.trcc-standalone-compose .main-close-btn {
+    display: none;
+}
+
+.new-chat-button-container {
+    display: flex !important;
+    justify-content: center;
+    align-items: center;
+    margin-top: 10px;
+}

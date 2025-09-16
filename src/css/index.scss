@@ -1,0 +1,1047 @@
+// $fa-font-path: "~font-awesome/fonts/";
+// @import "~font-awesome/scss/font-awesome";
+// .communication-center {
+//   @import '~bootstrap/scss/bootstrap';
+// }
+
+.trcc-plugin-body {
+    margin: 0;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+#trcc-root {
+    font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New', monospace;
+}
+
+.trcc-root {
+    position: absolute;
+    height: 100%;
+    z-index: 1039;
+    right: 0;
+    top: 0;
+}
+
+.reminder-modal-popup.rmnd-display-none {
+    display: none;
+}
+
+.reminder-modal-popup.rmnd-display-block {
+    display: block;
+}
+
+.reminder-modal-popup {
+    position: absolute;
+    top: 55px;
+    background: white;
+    // float: right;
+    right: 50px;
+    width: 370px;
+    height: calc(100dvh - 65px) !important;
+    @supports not (height: 100dvh) {
+        height: calc(var(--vh, 1vh) * 100 - 65px) !important;
+    };
+    z-index: 999;
+    //border-radius: 5px;
+    box-shadow: 0 2px 22px #0000004d;
+    overflow-y: hidden;
+}
+
+.rmnd-add-reminder-body,
+.rmnd-update-reminder-body {
+    height: calc(100dvh - 120px) !important;
+    overflow: auto;
+    padding: 16px;
+}
+
+// .reminder-modal-popup rmnd-widget rmnd-header .rmnd-header,
+// .reminder-modal-popup rmnd-widget rmnd-layout main.route-content {
+//  // width: 370px !important;
+//   @media screen and (max-width: 480px) {
+//     width: 100% !important;
+//   }
+// }
+
+.reminder-modal-popup .rmnd-widget .rmnd-footer button.float {
+    right: 65px;
+}
+
+.app-standalone-position .rmnd-widget .rmnd-footer button.float {
+    @media screen and (max-width: 480px) {
+        right: 15px;
+        bottom: 70px;
+    }
+}
+
+.reminder-modal-popup .rmnd-header .scroll-wrap {
+    height: 35px !important;
+}
+
+.reminder-modal-popup .rmnd-header .cu-grid-header {
+    height: 40px;
+}
+
+.add-reminder-dialog .mat-dialog-container,
+.update-reminder-dialog .mat-dialog-container,
+.display-reminder-dialog .mat-dialog-container {
+    width: 370px !important;
+
+    @media screen and (max-width: 480px) {
+        width: 100% !important;
+    }
+}
+
+.add-reminder-dialog,
+.update-reminder-dialog,
+.display-reminder-dialog {
+    max-width: 370px !important;
+    right: 50px;
+    bottom: 10px !important;
+    height: calc(100dvh - 65px) !important;
+    @supports not (height: 100dvh) {
+        height: calc(var(--vh, 1vh) * 100 - 65px) !important;
+    };
+
+    @media screen and (max-width: 480px) {
+        top: 5px !important;
+        height: calc(100dvh - 57px) !important;
+        @supports not (height: 100dvh) {
+            height: calc(var(--vh, 1vh) * 100 - 57px) !important;
+        };
+        right: 5px !important;
+        width: calc(100% - 10px) !important;
+    }
+}
+
+.notes-modal-popup #notes-app {
+    height: 100% !important;
+}
+
+.notes-modal-popup {
+    position: absolute;
+    top: 55px;
+    background: white;
+    float: right;
+    right: 50px;
+    width: 370px;
+    height: calc(100dvh - 70px);
+    @supports not (height: 100dvh) {
+        height: calc(var(--vh, 1vh) * 100 - 70px);
+    };
+    z-index: 999;
+    //border-radius: 5px;
+    box-shadow: 0 2px 22px #0000004d;
+
+    @media screen and (max-width: 480px) {
+        height: calc(100dvh - 10px) !important;
+        @supports not (height: 100dvh) {
+            height: calc(var(--vh, 1vh) * 100 - 10px) !important;
+        };
+    }
+}
+
+.notes-modal-popup.notes-display-none {
+    display: none;
+}
+
+.notes-modal-popup.notes-display-block {
+    display: block;
+}
+
+.mainpage-modal-popup #trcc-main-page-app {
+    height: 100% !important;
+}
+
+.mainpage-modal-popup {
+    // position: absolute;
+    top: 55px;
+    background: white;
+    float: right;
+    //width: 360px;
+    width: calc(85% - 50px) !important;
+    height: calc(100dvh - 60px) !important;
+    @supports not (height: 100dvh) {
+        height: calc(var(--vh, 1vh) * 100 - 60px) !important;
+    };
+    z-index: 1000;
+    transition: transform 0.7s ease-in-out;
+    transform: translateX(100%);
+    position: fixed;
+    right: 0;
+
+    @media screen and (max-width: 1129px) {
+        width: calc(100% - 55px) !important;
+    }
+}
+
+// .mainpage-modal-popup.mainpage-display-none {
+// }
+.mainpage-modal-popup.mainpage-display-block {
+    //display: block;
+    transform: translateX(0);
+    right: 50px;
+}
+
+.mainpage-modal-popup-outer {
+    width: 100% !important;
+    background: #38383880;
+    position: fixed;
+    height: 100% !important;
+    left: 0;
+    top: 0;
+    z-index: 999;
+    visibility: hidden;
+}
+
+.mainpage-showbackground {
+    -webkit-animation: mainPageAnimationshow 0.7s forwards;
+    animation: mainPageAnimationshow 0.7s forwards;
+}
+
+.mainpage-hidebackground {
+    -webkit-animation: mainPageAnimationhide 0.7s forwards;
+    animation: mainPageAnimationhide 0.7s forwards;
+}
+
+@keyframes mainPageAnimationshow {
+    0% {
+        visibility: hidden;
+    }
+
+    90% {
+        visibility: hidden;
+    }
+
+    100% {
+        visibility: visible;
+    }
+}
+
+@-webkit-keyframes mainPageAnimationshow {
+    0% {
+        visibility: hidden;
+    }
+
+    90% {
+        visibility: hidden;
+    }
+
+    100% {
+        visibility: visible;
+    }
+}
+
+@keyframes mainPageAnimationhide {
+    0% {
+        visibility: visible;
+    }
+
+    90% {
+        visibility: visible;
+    }
+
+    100% {
+        visibility: hidden;
+    }
+}
+
+@-webkit-keyframes mainPageAnimationhide {
+    0% {
+        visibility: visible;
+    }
+
+    90% {
+        visibility: visible;
+    }
+
+    100% {
+        visibility: hidden;
+    }
+}
+
+.app-standalone-position {
+    top: 59px !important;
+
+    @media screen and (max-width: 480px) {
+        position: absolute;
+        top: 0 !important;
+        height: calc(100dvh - 62px) !important;
+        @supports not (height: 100dvh) {
+            height: calc(var(--vh, 1vh) * 100 - 62px) !important;
+        };
+        box-shadow: none;
+        // padding-bottom: 5px;
+        right: 0 !important;
+        z-index: 1040 !important;
+        width: calc(100%) !important;
+    }
+}
+
+.trccApplicationOuter.expand {
+    .app-standalone-position {
+        @media screen and (max-width: 480px) {
+            height: calc(100dvh - 130px) !important;
+            @supports not (height: 100dvh) {
+                height: calc(var(--vh, 1vh) * 100 - 130px) !important;
+            };
+        }
+    }
+}
+
+.trccApplicationOuter.minimize {
+    .app-standalone-position {
+        @media screen and (max-width: 480px) {
+            height: calc(100dvh - 22px) !important;
+            @supports not (height: 100dvh) {
+                height: calc(var(--vh, 1vh) * 100 - 22px) !important;
+            };
+        }
+    }
+}
+
+.trccPluginStandaloneApp.hidden {
+    .app-standalone-position {
+        @media screen and (max-width: 480px) {
+            height: calc(100dvh) !important;
+            @supports not (height: 100dvh) {
+                height: calc(var(--vh, 1vh) * 100) !important;
+            };
+        }
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .trccPluginStandaloneApp.fullView {
+        .trccPluginSidenav {
+            display: none;
+        }
+
+        .trccApplicationOuter {
+            z-index: 1601 !important;
+        }
+
+        .app-standalone-position {
+            height: 100dvh !important;
+            @supports not (height: 100dvh) {
+                height: calc(var(--vh, 1vh) * 100) !important;
+            };
+        }
+    }
+}
+
+.trccPluginStandaloneApp .trccApplicationMain {
+
+    .app-messenger-service,
+    .app-main-menu {
+        height: 100% !important;
+    }
+
+    .app-messenger-service {
+        display: block !important;
+
+        .history-model-head {
+            @media screen and (max-width: 1300px) {
+                padding: 0 7px;
+                height: 62px;
+            }
+        }
+
+        .wrapper {
+            flex-direction: row !important;
+            justify-content: unset !important;
+            align-items: unset !important;
+            height: 100% !important;
+            overflow: hidden !important;
+        }
+    }
+
+    .blue-bubble {
+        height: 100% !important;
+        right: 0 !important;
+    }
+
+    .app-history-modal {
+        position: unset !important;
+        width: 100% !important;
+        height: 100% !important;
+        box-shadow: unset;
+    }
+}
+
+.trccPluginStandaloneApp .trccApplicationMain {
+    .app-setting-modal {
+        width: 100%;
+        position: unset;
+        height: 100%;
+
+        .setting-model-result {
+            padding-right: 8px;
+            height: calc(100% - 52px) !important;
+        }
+
+        .setting-model-item {
+            width: auto !important;
+
+            .setting-checkboxses {
+                justify-content: end;
+                align-items: center;
+            }
+        }
+    }
+
+    .messenger-service-root {
+        position: unset;
+        height: auto;
+        width: 100%;
+        display: block;
+        background: #fff;
+
+        .wrapper {
+            width: 100%;
+        }
+
+        .not-connected {
+            visibility: visible;
+            position: absolute;
+            z-index: 1200;
+            background: #f2f3f4;
+            right: 13%;
+            top: 10px;
+            color: #222833;
+        }
+    }
+
+    .app-main-menu,
+    .app-list-item {
+        width: 100%;
+    }
+
+    .app-list {
+        padding: 0 9px 0 15px !important;
+    }
+
+    .app-list,
+    .app-history-modal .history-model {
+        height: 100% !important;
+    }
+
+    .app-history-modal {
+        min-height: unset;
+        box-shadow: unset;
+
+        button.setting-btn-right {
+            margin-right: 0;
+        }
+    }
+
+    .app-notification-modal {
+        position: absolute;
+        right: 0;
+        width: 100%;
+        height: 100%;
+        z-index: 9999;
+        top: 0;
+        max-height: 100%;
+    }
+
+    .history-model-result {
+        height: 88%;
+    }
+
+    button.start-button {
+        display: none !important;
+    }
+
+    .topics-box {
+        position: relative;
+    }
+
+    .app-topics {
+        position: absolute;
+        z-index: 9999;
+        margin-right: 0 !important;
+        bottom: 0;
+        width: 100%;
+    }
+
+    .app-topic-container {
+        width: 100%;
+    }
+
+    .app-topic {
+        width: 100%;
+        max-width: unset;
+    }
+
+    .app-topics .topics-container {
+        flex-direction: column;
+        gap: 1px;
+    }
+
+    .app-topic-container.topic-wrapper:has(.app-topic.minimized) {
+        order: 1;
+        height: auto !important;
+    }
+
+    .messenger-service-root.is-opened {
+        height: 100% !important;
+
+        .wrapper.opened {
+            height: 100%;
+            min-height: 100%;
+            min-width: 100%;
+            width: 100%;
+            flex-direction: column;
+            box-sizing: border-box;
+            display: flex;
+
+            .mat-badge-content.mat-badge-active {
+                top: 0 !important;
+                left: 0 !important;
+            }
+        }
+
+        .topics-box {
+            display: block !important;
+            position: relative;
+        }
+
+        .mat-card.mat-card {
+            height: 100%;
+            max-height: 100%;
+        }
+
+        .app-topic.minimized .mat-card.mat-card {
+            justify-content: end;
+        }
+
+        .app-topic {
+            width: 100%;
+            max-width: 100%;
+        }
+
+        .app-topic-container.topic-wrapper {
+            width: 100%;
+            height: 100%;
+            overflow: auto;
+
+            .close-btn {
+                width: 28px;
+                height: 28px;
+
+                .material-icons {
+                    font-size: 18px;
+                }
+            }
+
+            .add-more-users {
+                width: 28px;
+                height: 28px;
+            }
+
+            .app-avatar.normal-size {
+                width: 28px;
+                height: 28px;
+            }
+
+            .app-add-user {
+                height: auto;
+            }
+
+            .app-list {
+                max-height: unset;
+                max-width: 100%;
+            }
+
+            .app-list-item {
+                max-width: 100%;
+            }
+
+            .participant-section {
+                width: calc(100% - 15px);
+            }
+
+        }
+
+        .topics-container {
+            height: 100%;
+        }
+
+        .extension-box {
+            width: 100%;
+        }
+
+        app-topics {
+            width: 100%;
+            height: 100%;
+            margin: 0 !important;
+            //position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            //z-index:9999;
+        }
+    }
+
+    .messenger-service-root {
+        .app-topic.minimized {
+            @media screen and (max-width: 480px) {
+                position: absolute;
+                bottom: 0;
+            }
+        }
+
+        .wrapper {
+            @media screen and (max-width: 480px) {
+                padding-bottom: 0;
+            }
+        }
+    }
+}
+
+.trccPluginStandaloneApp {
+
+    .reminder-modal-popup:has(.rmnd-internal-container) {
+        overflow: hidden;
+    }
+
+    .app-history-modal {
+        .app-list {
+            max-height: unset !important;
+            max-width: unset !important;
+            overflow-y: auto !important;
+        }
+
+        .add-user-container,
+        .app-list-item {
+            max-width: unset !important;
+        }
+    }
+
+    .app-messenger-service .head-btns button {
+        padding: 7px 10px !important;
+    }
+
+    .trccApplicationMain.active-1 {
+        .history-model-result:empty {
+            height: auto !important;
+        }
+
+        .history-model.chat .history-model-result:not(:empty) {
+            height: calc(100dvh - 114px) !important;
+            @supports not (height: 100dvh) {
+                height: calc(var(--vh, 1vh) * 100 - 114px) !important;
+            };
+
+            @media screen and (max-width: 480px) {
+                overflow-y: hidden;
+                height: calc(100dvh - 165px) !important;
+                @supports not (height: 100dvh) {
+                    height: calc(var(--vh, 1vh) * 100 - 165px) !important;
+                };
+            }
+        }
+
+        .history-model.chat .history-model-search:not(:empty) {
+            max-height: calc(100dvh - 32px) !important;
+            @supports not (max-height: 100dvh) {
+                max-height: calc(var(--vh, 1vh) * 100 - 32px) !important;
+            };
+
+            @media screen and (max-width: 480px) {
+                max-height: calc(100dvh - 92px) !important;
+                @supports not (max-height: 100dvh) {
+                    max-height: calc(var(--vh, 1vh) * 100 - 92px) !important;
+                };
+            }
+
+            .history-modal-users .app-list {
+                height: calc(100dvh - 110px) !important;
+                @supports not (height: 100dvh) {
+                    height: calc(var(--vh, 1vh) * 100 - 110px) !important;
+                };
+                @media screen and (max-width: 480px) {
+                    height: calc(100dvh - 168px) !important;
+                    @supports not (height: 100dvh) {
+                        height: calc(var(--vh, 1vh) * 100 - 168px) !important;
+                    };
+                }
+            }
+        }
+
+        .history-model.whatsapp .history-model-result:not(:empty),
+        .history-model.facebook .history-model-result:not(:empty) {
+            height: calc(100dvh - 75px) !important;
+            @supports not (height: 100dvh) {
+                height: calc(var(--vh, 1vh) * 100 - 75px) !important;
+            };
+
+            @media screen and (max-width: 480px) {
+                overflow-y: auto;
+                height: calc(100dvh - 114px) !important;
+                @supports not (height: 100dvh) {
+                    height: calc(var(--vh, 1vh) * 100 - 114px) !important;
+                };
+            }
+        }
+
+        .app-history-modal .history-model-result:not(:empty) {
+            height: calc(100dvh - 65px) !important;
+            padding: 10px;
+
+            @supports not (height: 100dvh) {
+                height: calc(var(--vh, 1vh) * 100 - 65px) !important;
+            };
+
+            @media screen and (max-width: 480px) {
+                overflow-y: auto;
+                height: auto !important;
+
+                .app-back-to-top {
+                    right: 30px;
+                    bottom: 93px;
+                }
+            }
+        }
+
+        .history-modal-users .app-list {
+            max-height: calc(100dvh - 126px) !important;
+            @supports not (max-height: 100dvh) {
+                max-height: calc(var(--vh, 1vh) * 100 - 126px) !important;
+            };
+        }
+
+        .rmnd-internal-container {
+            height: 100dvh;
+            @supports not (height: 100dvh) {
+                height: calc(var(--vh, 1vh) * 100);
+            };
+            overflow: auto;
+        }
+    }
+
+    .trccApplicationMain.active-2 {
+        .history-model.chat .history-model-result:not(:empty) {
+            height: calc(50dvh - 114px) !important;
+            @supports not (height: 50dvh) {
+                height: calc(var(--vh, 1vh) * 50 - 114px) !important;
+            };
+        }
+
+        .history-model.whatsapp .history-model-result:not(:empty),
+        .history-model.facebook .history-model-result:not(:empty) {
+            height: calc(50dvh - 75px) !important;
+            @supports not (height: 50dvh) {
+                height: calc(var(--vh, 1vh) * 50 - 75px) !important;
+            };
+        }
+
+        .app-history-modal .history-model-result:not(:empty) {
+            height: calc(50dvh - 65px) !important;
+            @supports not (height: 50dvh) {
+                height: calc(var(--vh, 1vh) * 50 - 65px) !important;
+            };
+        }
+
+        .history-modal-users .app-list {
+            max-height: calc(50dvh - 126px) !important;
+            @supports not (max-height: 50dvh) {
+                max-height: calc(var(--vh, 1vh) * 50 - 126px) !important;
+            };
+        }
+
+        .history-model.chat .history-model-search:not(:empty) {
+            .history-modal-users .app-list {
+                height: calc(50dvh - 123px) !important;
+                @supports not (height: 50dvh) {
+                    height: calc(var(--vh, 1vh) * 50 - 123px) !important;
+                };
+            }
+        }
+
+        .rmnd-internal-container {
+            height: 50dvh;
+            @supports not (height: 50dvh) {
+                height: calc(var(--vh, 1vh) * 50);
+            };
+            overflow: auto;
+        }
+    }
+
+    .trccApplicationMain.active-3 {
+        .history-model.chat .history-model-result:not(:empty) {
+            height: calc(33dvh - 110px) !important;
+            @supports not (height: 33dvh) {
+                height: calc(var(--vh, 1vh) * 33 - 110px) !important;
+            };
+        }
+
+        .history-model.whatsapp .history-model-result:not(:empty),
+        .history-model.facebook .history-model-result:not(:empty) {
+            height: calc(33dvh - 75px) !important;
+            @supports not (height: 33dvh) {
+                height: calc(var(--vh, 1vh) * 33 - 75px) !important;
+            };
+        }
+
+        .app-history-modal .history-model-result:not(:empty) {
+            height: calc(33dvh - 65px) !important;
+            @supports not (height: 33dvh) {
+                height: calc(var(--vh, 1vh) * 33 - 65px) !important;
+            };
+        }
+
+        .history-modal-users .app-list {
+            max-height: calc(33dvh - 126px) !important;
+            @supports not (max-height: 33dvh) {
+                max-height: calc(var(--vh, 1vh) * 33 - 126px) !important;
+            };
+        }
+
+        .history-model.chat .history-model-search:not(:empty) {
+            .history-modal-users .app-list {
+                height: calc(33dvh - 120px) !important;
+                @supports not (height: 33dvh) {
+                    height: calc(var(--vh, 1vh) * 33 - 120px) !important;
+                };
+            }
+        }
+
+        .rmnd-internal-container {
+            height: 33dvh;
+            @supports not (height: 33dvh) {
+                height: calc(var(--vh, 1vh) * 33);
+            };
+            overflow: auto;
+        }
+
+        .app-topic {
+            .extension-box, .emoji-mart, .emoji-mart-scroll {
+                height: 100px !important;
+            }
+
+            .emoji-mart.emoji-mart-small {
+                margin: 0;
+            }
+        }
+
+    }
+
+    //TODO: check if in use
+    .trccApplicationOuter .expand {
+        .history-model.chat .history-model-search:not(:empty) {
+            @media screen and (max-width: 480px) {
+                max-height: calc(100dvh - 161px) !important;
+                @supports not (max-height: 100dvh) {
+                    max-height: calc(var(--vh, 1vh) * 100 - 161px) !important;
+                };
+            }
+
+            .history-modal-users .app-list {
+                @media screen and (max-width: 480px) {
+                    height: calc(100dvh - 228px) !important;
+                    @supports not (height: 100dvh) {
+                        height: calc(var(--vh, 1vh) * 100 - 228px) !important;
+                    };
+                }
+            }
+        }
+    }
+
+    //TODO: check if in use
+    .trccApplicationOuter .minimize {
+        .history-model.chat .history-model-search:not(:empty) {
+            @media screen and (max-width: 480px) {
+                max-height: calc(100dvh - 161px) !important;
+                @supports not (max-height: 100dvh) {
+                    max-height: calc(var(--vh, 1vh) * 100 - 161px) !important;
+                };
+            }
+
+            .history-modal-users .app-list {
+                @media screen and (max-width: 480px) {
+                    height: calc(100dvh - 122px) !important;
+                    @supports not (height: 100dvh) {
+                        height: calc(var(--vh, 1vh) * 100 - 122px) !important;
+                    };
+                }
+            }
+        }
+    }
+
+    .trccApplicationOuter.expand {
+        .app-history-modal .history-model-result:not(:empty) {
+            @media screen and (max-width: 480px) {
+                .app-back-to-top {
+                    right: 30px;
+                    bottom: 160px;
+                }
+            }
+        }
+    }
+
+    .trccApplicationOuter.minimize {
+        .app-history-modal .history-model-result:not(:empty) {
+            @media screen and (max-width: 480px) {
+                .app-back-to-top {
+                    right: 30px !important;
+                    bottom: 53px !important;
+                }
+            }
+        }
+    }
+
+    .app-history-modal {
+
+        .history-model-result .history-container {
+            justify-content: space-between;
+
+            .mat-card-avatar {
+                max-width: 60% !important;
+            }
+
+            .topic-label {
+                max-width: 40% !important;
+            }
+        }
+
+        .history-search-input {
+            height: 29px;
+        }
+
+    }
+
+    .messenger-service-root.is-opened .action-default .flex-fill {
+        gap: 30px;
+
+        .edit-container-default {
+            flex: 1;
+        }
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .trccPluginStandaloneApp.fullView .trccApplicationMain.active-1 {
+        .history-model.chat .history-model-search:not(:empty) {
+            max-height: 100dvh !important;
+            @supports not (max-height: 100dvh) {
+                max-height: calc(var(--vh, 1vh) * 100) !important;
+            };
+
+            .history-modal-users app-list {
+                height: calc(100dvh - 108px) !important;
+                @supports not (height: 100dvh) {
+                    height: calc(var(--vh, 1vh) * 100 - 108px) !important;
+                };
+            }
+        }
+
+    }
+}
+
+
+#softphoneContainer {
+    #softphoneRoot {
+        width: 100%;
+        height: 100%;
+        all: inherit !important;
+    }
+
+    #softphoneRoot > div:first-child {
+        height: 100%;
+        width: 100%;
+        position: relative;
+        transform: none !important;
+    }
+
+    #softphoneRoot > div:first-child > div:first-child {
+        height: 100%;
+    }
+}
+
+//will check and move with related functionality
+#softphoneContainer.active-1 ul {
+    max-height: 810px !important;
+}
+
+#softphoneContainer.active-2 ul {
+    max-height: 320px !important;
+}
+
+#softphoneContainer.active-3 ul {
+    max-height: 160px !important;
+}
+
+.app-history-modal {
+
+    //Change background colors
+    .history-model {
+        .history-model-search {
+            padding: 15px !important;
+            margin: 0;
+        }
+
+        .search-title {
+            margin: 0 !important;
+        }
+    }
+
+    //Chat
+    .history-model.chat {
+        .history-model-search {
+            background: #c7e8e5;
+        }
+    }
+
+    //whatsapp
+    .history-model.whatsapp {
+        .history-model-search {
+            background: #c9e7ce;
+        }
+    }
+
+    //facebook
+    .history-model.facebook {
+        .history-model-search {
+            background: #bfddf8;
+        }
+    }
+}
+
+//softphone
+#softPhoneHeader {
+    background: #c8e8d8;
+}
+
+//Cross icon of applications
+.trccPluginStandaloneApp {
+
+    //softphone
+    #softPhoneHeader div:nth-child(3) > button {
+        background: #fff;
+        padding: 6px;
+        margin: 0 15px 0 5px;
+
+        svg {
+            width: 16px;
+            height: 16px;
+            color: #4e5564;
+            font-weight: bold;
+            stroke: #4e5564;
+        }
+    }
+
+    //Chat
+    .search-title .material-icons {
+        background: #fff;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 28px;
+        height: 28px;
+        border-radius: 50%;
+        font-size: 18px;
+        font-weight: bold;
+        color: #4e5564;
+    }
+}

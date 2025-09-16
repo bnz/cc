@@ -1,0 +1,150 @@
+@import '../../../../common/variables.scss';
+
+.trcc-plugin-mail-container {
+  z-index: 1;
+  transition: width 2s;
+  .search-bar {
+    padding: 20px;
+    border-left: 1px solid $borderColor;
+    .search-box .form-control {
+      padding-left: 2.375rem;
+      width: 40vh;
+      background-color: #f8f8f8;
+    }
+    input::placeholder {
+      font-size: 12px;
+    }
+    .search-box .form-control-feedback {
+      position: absolute;
+      z-index: 2;
+      display: block;
+      width: 2.375rem;
+      height: 2.375rem;
+      line-height: 2.375rem;
+      text-align: center;
+      pointer-events: none;
+      color: #aaa;
+    }
+  }
+  .MuiPaper-root {
+    table {
+      thead {
+        border-top: 1px solid $borderColor;
+        tr {
+          th {
+            font-size: 11px;
+            color: $iconColor;
+            border: none;
+          }
+        }
+      }
+      tbody {
+        .parent-table-row {
+          border-bottom: 1px solid #f1f1f1;
+          height: 45px;
+          cursor: pointer;
+          .MuiTableCell-root {
+            border: none;
+          }
+          .subject {
+            width: 35vh;
+          }
+          .caption {
+            color: #9d9ca6;
+            width: 62vh;
+          }
+          .time {
+            color: #9d9ca6;
+            text-align: right;
+            padding-right: 15px;
+            i {
+              color: #9d9ca6;
+              padding-left: 10px;
+              cursor: pointer;
+            }
+          }
+          td {
+            font-size: 12px;
+            border-top: none;
+            padding: 5px;
+            .agent {
+              cursor: pointer;
+              .i-user {
+                font-size: 20px;
+              }
+              .agent-name {
+                line-height: 20px;
+              }
+            }
+            .notification-type {
+              padding: 0px 35px;
+              font-size: 13px;
+            }
+            i {
+              color: $blackColor;
+            }
+            .notification-type {
+              padding: 0px 35px;
+              font-size: 13px;
+            }
+          }
+        }
+        .unread-class {
+          td {
+            font-weight: bold;
+          }
+        }
+        .read-class {
+          background: $readColor;
+        }
+        .child-table-row {
+          display: none;
+          font-size: 20px;
+          .MuiTableCell-root {
+            border: none;
+          }
+          table {
+            td {
+              font-size: 12px;
+            }
+            margin-left: -13px;
+            .child-row {
+              border-bottom: 1px solid #f1f1f1;
+              height: 50px;
+              .child-row-time,
+              i {
+                color: #9d9ca6;
+                text-align: right;
+                max-width: 15%;
+              }
+              .user-details {
+                .subject {
+                  max-width: 3%;
+                }
+                .sender-name {
+                  cursor: pointer;
+                  font-weight: bold;
+                }
+                .i-user {
+                  font-size: 20px;
+                  margin-right: 10px;
+                }
+              }
+            }
+            .msg-box {
+              height: 100px;
+              .text-box {
+                width: 100%;
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+  .list-loader {
+    text-align: center;
+    font-size: 50px;
+    margin: 50px 0px;
+  }
+}

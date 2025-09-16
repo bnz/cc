@@ -1,0 +1,5 @@
+export { initChatApp, openChatApp, initNewChatApp, triggerChatOpenByEvent } from "./chat"
+export { isMailApp, initMailApp, closeMailApp } from "./mail"
+export { initNotification } from "./notification"
+export { initPhone, initSoftphoneApp } from "./phone"
+export { initNotificationApp } from "./reminder"

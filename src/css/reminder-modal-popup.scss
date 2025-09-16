@@ -1,0 +1,29 @@
+.reminder-modal-popup.rmnd-display-none {
+    display: none;
+}
+
+.reminder-modal-popup.rmnd-display-block {
+    display: block;
+}
+
+.reminder-modal-popup {
+    position: absolute;
+    top: 55px;
+    background: white;
+    // float: right;
+    right: 50px;
+    width: 370px;
+    height: calc(100dvh - 65px) !important;
+    @supports not (height: 100dvh) {
+        height: calc(var(--vh, 1vh) * 100 - 65px) !important;
+    };
+    z-index: 999;
+    //border-radius: 5px;
+    box-shadow: 0 2px 22px #0000004d;
+    overflow-y: hidden;
+}
+
+// TODO ???
+.reminder-modal-popup .rmnd-widget .rmnd-footer button.float {
+    right: 65px;
+}

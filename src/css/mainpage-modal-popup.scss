@@ -1,0 +1,44 @@
+.mainpage-modal-popup #trcc-main-page-app {
+    height: 100% !important;
+}
+
+.mainpage-modal-popup {
+    // position: absolute;
+    top: 55px;
+    background: white;
+    float: right;
+    //width: 360px;
+    width: calc(85% - 50px) !important;
+    height: calc(100dvh - 60px) !important;
+    @supports not (height: 100dvh) {
+        height: calc(var(--vh, 1vh) * 100 - 60px) !important;
+    };
+    z-index: 1000;
+    transition: transform 0.7s ease-in-out;
+    transform: translateX(100%);
+    position: fixed;
+    right: 0;
+
+    @media screen and (max-width: 1129px) {
+        width: calc(100% - 55px) !important;
+    }
+}
+
+// .mainpage-modal-popup.mainpage-display-none {
+// }
+.mainpage-modal-popup.mainpage-display-block {
+    //display: block;
+    transform: translateX(0);
+    right: 50px;
+}
+
+.mainpage-modal-popup-outer {
+    width: 100% !important;
+    background: #38383880;
+    position: fixed;
+    height: 100% !important;
+    left: 0;
+    top: 0;
+    z-index: 999;
+    visibility: hidden;
+}
