@@ -1,0 +1,14 @@
+{
+  "files": {
+    "main.js": "/plugin-build/js/bundle.js?v=1705934321407",
+    "main.js.map": "/plugin-build/js/bundle.js.map?v=1705934321407",
+    "index.html": "/index.html",
+    "plugin-build/js/bundle.js.LICENSE.txt?v=1705934321407": "/plugin-build/js/bundle.js.LICENSE.txt?v=1705934321407",
+    "precache-manifest.78a738e3b33945244237fe2d0c983594.js": "/precache-manifest.78a738e3b33945244237fe2d0c983594.js",
+    "service-worker.js": "/service-worker.js"
+  },
+  "entrypoints": [
+    "plugin-build/js/bundle.js?v=1705934321407",
+    "plugin-build/js/bundle.js.map?v=1705934321407"
+  ]
+}
